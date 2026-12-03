@@ -7,10 +7,12 @@ fixed, so every run writes exactly the same bytes.
 import os
 
 # The review: a house cat's verdict on the home office it has to share.
-# Placeholder wording; the final line is locked after the candidate duels.
+# Locked after three rounds of pairwise duels against 72 rival candidates:
+# the lap that vanishes when the camera turns on, and the owner who
+# evicts the cat in the name of professionalism while wearing pajama pants.
 ENTRY = (
-    "One star. My chair, my keyboard, my sunbeam, and somehow "
-    "his job gets all three."
+    "His lap exists until the camera turns on. Then I'm evicted for "
+    "professionalism by a man in pajama pants."
 )
 
 
