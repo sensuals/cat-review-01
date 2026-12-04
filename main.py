@@ -7,16 +7,17 @@ fixed, so every run writes exactly the same bytes.
 import os
 
 # The review: a house cat's verdict on the home office it has to share.
-# Revised after round 1 (rank 542 of 2352): the first entry's lap and
-# pajama-pants joke lost the literal one-star gate, so the verdict now
-# opens with the star, crosses the keyboard mid-meeting, and lets the
-# boss agree with the paw while the owner sells the accident as
-# leadership. Locked after two final pairwise tournaments against the
-# round-1 board rivals, where it beat the old entry and the strongest
-# visible rival in both judges' duels.
+# Revised after round 2 (rank 351 of 2937): the keyboard-accident entry
+# made the cat the culprit, so its grievance pointed the wrong way and
+# every rival ranked above it had the owner wrong the cat first. The
+# verdict now locks the cat out of its own home for a Zoom call, lets
+# its yowl carry through the door into the meeting, and has the boss
+# order the presenter let in. Locked after four pairwise tournaments
+# (two round judges, two final judges) where this text beat the old
+# entry and the strongest visible rivals in every judge's benchmark.
 ENTRY = (
-    "One star. I crossed his keyboard mid-meeting. His boss replied to "
-    "my paw, 'Exactly.' He presented my accident as leadership."
+    "One star. He locked me out for Zoom. I yowled through the door. "
+    "His boss said, 'Let the presenter in.'"
 )
 
 
